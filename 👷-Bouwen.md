@@ -1,4 +1,4 @@
-## Mobile first
+## 📲 Mobile first
 Met mobile first verwerk je eerst alle content in een 1 column layout. Dit betekent dat je goed moet nadenken wat voor hiërarchie je wilt toepassen. Welke elementen zijn het belangrijkst en wat wil je dat de gebruiker doet?
 Deze manier van werken was nieuw voor mij. Ik ben namelijk gewend om eerst alles op een groot scherm te positioneren en later te rangschikken voor kleinere formaten. Nu ik eerst de waarden voor mobile bovenaan mijn stylesheet had staan, haalde ik dit soms nog door elkaar. Ik werkte de waarde voor smalle schermen bij, terwijl ik mijn browser nog op groot had staan. Naarmate het product vorderde wende ik hieraan en zie ik er voordelen in. Zowel desktop first als mobile first hebben hun voor- en nadelen.
 Aangezien we binnen dit project mobile first werkte en de website een one-page design had, kon ik het enigszins eenvoudig responsive maken.
@@ -8,7 +8,7 @@ Ik heb slechts één media query hoeven te gebruiken.
 ```
 Voor volgende projecten wil ik em gaan toepassen in plaats van px, zodat het resultaat voorspelbaarder word op diverse apparaten.
 
-## Stylesheet structuur
+## 🗒️ Stylesheet structuur
 
 Net zoals bij andere projecten vind ik het fijn om met custom properties te werken. Deze heb ik gebasseerd op het ontwerp van de opdrachtgever.
 ```css
@@ -58,7 +58,7 @@ Door middel van een simpele keyframe animatie laat ik dit handje zwaaien, wat ik
 }
 ```
 
-## Fullscreen
+## 🎞️ Fullscreen
 
 Eén van mijn eigen invullingen is het tot fullscreen maken van een afbeelding. Dit heb ik gedaan door middel van transforms. Hier vroegen ook de opdrachtgevers naar en gaven aan dat transforms beter zijn voor de performance in vergelijking met width en height. Dit komt omdat een translate slechts dat element verplaatst, terwijl width en height alle elementen opnieuw laat "tekenen".
 
