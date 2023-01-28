@@ -14,5 +14,5 @@ Naast de layout heb ik me bezig gehouden met animaties en micro-interacties. Hie
 1. Deze maakt het mogelijk om een afbeelding naar fullscreen te animeren. Hierbij heb ik dus ook dit onderdeel geanimeerd met transform.
 2. Met betrekking tot het animeren vond ik het leuk om veel kleine elementjes te laten bewegen, zodat het ontwerp (nog) speelser is. Zoals een handje die zwaait naast de profiel foto, en het lichtjes laten bewegen van emoji's en tags op een afbeelding.
 
-<img src="https://user-images.githubusercontent.com/112861614/215273356-10976ba8-ea34-4156-8bc2-35bcb4820d0c.jpg" height="350px">
-<img src="https://user-images.githubusercontent.com/112861614/215273358-987be4be-2455-4366-8ea9-2981f50f24a2.jpg" height="350px">
+<img src="https://user-images.githubusercontent.com/112861614/215273356-10976ba8-ea34-4156-8bc2-35bcb4820d0c.jpg" height="300px">
+<img src="https://user-images.githubusercontent.com/112861614/215273358-987be4be-2455-4366-8ea9-2981f50f24a2.jpg" height="300px">
