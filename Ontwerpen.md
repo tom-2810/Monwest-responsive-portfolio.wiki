@@ -10,7 +10,7 @@ Om een goed beeld te krijgen van de hierarchie van de website heb ik een begin g
 <img src="https://user-images.githubusercontent.com/112861614/215273050-45de216f-53cd-4c3b-8bf7-147ebd0ffd0e.png" height="850px">
 
 ## Leuke toevoegingen
-Naast de layout heb ik me bezig gehouden met animaties en micro-interacties. Hiervoor hebben we op locatie heel snel wat schetsjes gemaakt, waarna we vervolgens gingen turven. Hieruit kwamen twee ideeën die ik verder zou uitwerken. 
+Naast de layout heb ik me bezig gehouden met animaties en micro-interacties. Hiervoor hebben we op school heel snel wat schetsjes gemaakt, waarna we vervolgens gingen turven. Hieruit kwamen twee ideeën die ik verder zou uitwerken. 
 1. Deze maakt het mogelijk om een afbeelding naar fullscreen te animeren. Hierbij heb ik dus ook dit onderdeel geanimeerd met transform.
 2. Met betrekking tot het animeren vond ik het leuk om veel kleine elementjes te laten bewegen, zodat het ontwerp (nog) speelser is. Zoals een handje die zwaait naast de profiel foto, en het lichtjes laten bewegen van emoji's en tags op een afbeelding.
 
