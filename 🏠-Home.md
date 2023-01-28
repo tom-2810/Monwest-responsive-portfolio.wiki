@@ -1,4 +1,4 @@
-# Inhoudsopgave
+# 📃 Inhoudsopgave
 - [Analyseren](https://github.com/tom-2810/Monwest-responsive-portfolio/wiki/Analyseren)
 - [Ontwerpen](https://github.com/tom-2810/Monwest-responsive-portfolio/wiki/Ontwerpen)
 - [Bouwen](https://github.com/tom-2810/Monwest-responsive-portfolio/wiki/Bouwen)
