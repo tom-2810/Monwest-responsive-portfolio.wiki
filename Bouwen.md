@@ -37,6 +37,27 @@ Net zoals bij andere projecten vind ik het fijn om met custom properties te werk
 
 Naast mobile first heb ik de stylesheet zo opgesteld, dat alle bijbehorende classes en id's bij elkaar staan. En met een paar comments probeer ik beter overzicht te creëren tussen onderdelen, zoals "page section" die enkel alle sections in volgorde bevat en "animations" die vanzelfsprekend alle keyframes aankondigd. Ditzelfde heb ik toegepast in de media query voor desktop.
 
+Door middel van een simpele keyframe animatie laat ik dit handje zwaaien, wat ik een leuke toevoeging vind aan het speelse ontwerp.
+
+![wave](https://user-images.githubusercontent.com/112861614/215275281-038c1d7f-9346-4a57-960c-1600c90c8568.gif)
+
+```css
+@keyframes wave {
+    0% {
+        transform: rotate(0);
+    }
+
+    50% {
+        transform: rotate(-10deg);
+    }
+
+    100% {
+        transform: rotate(0);
+
+    }
+}
+```
+
 ## Fullscreen
 
 Eén van mijn eigen invullingen is het tot fullscreen maken van een afbeelding. Dit heb ik gedaan door middel van transforms. Hier vroegen ook de opdrachtgevers naar en gaven aan dat transforms beter zijn voor de performance in vergelijking met width en height. Dit komt omdat een translate slechts dat element verplaatst, terwijl width en height alle elementen opnieuw laat "tekenen".
