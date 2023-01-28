@@ -42,6 +42,11 @@ Naast mobile first heb ik de stylesheet zo opgesteld, dat alle bijbehorende clas
 Eén van mijn eigen invullingen is het tot fullscreen maken van een afbeelding. Dit heb ik gedaan door middel van transforms. Hier vroegen ook de opdrachtgevers naar en gaven aan dat transforms beter zijn voor de performance in vergelijking met width en height. Dit komt omdat een translate slechts dat element verplaatst, terwijl width en height alle elementen opnieuw laat "tekenen".
 
 ```js
+    let featuredContainerX = featuredContainer.getBoundingClientRect().left;
+    let featuredContainerY = featuredContainer.getBoundingClientRect().top;
+```
+
+```js
 if(featuredFullscreen.classList.contains("open")) {
         featuredFullscreen.style.transform = null;
     } else {
