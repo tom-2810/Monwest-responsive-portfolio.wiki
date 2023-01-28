@@ -1,0 +1,6 @@
+# [Home](https://github.com/tom-2810/Monwest-responsive-portfolio/wiki/Home)
+# [Analyseren](https://github.com/tom-2810/Monwest-responsive-portfolio/wiki/Analyseren)
+# [Ontwerpen](https://github.com/tom-2810/Monwest-responsive-portfolio/wiki/Ontwerpen)
+# [Bouwen](https://github.com/tom-2810/Monwest-responsive-portfolio/wiki/Bouwen)
+# [Integreren](https://github.com/tom-2810/Monwest-responsive-portfolio/wiki/Integreren)
+# [Testen](https://github.com/tom-2810/Monwest-responsive-portfolio/wiki/Testen)
