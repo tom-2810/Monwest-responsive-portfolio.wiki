@@ -16,3 +16,9 @@ Naast de layout heb ik me bezig gehouden met animaties en micro-interacties. Hie
 
 <img src="https://user-images.githubusercontent.com/112861614/215273356-10976ba8-ea34-4156-8bc2-35bcb4820d0c.jpg" height="300px">
 <img src="https://user-images.githubusercontent.com/112861614/215273358-987be4be-2455-4366-8ea9-2981f50f24a2.jpg" height="300px">
+
+## Plan
+
+De website wordt een one-pager. Dit betekent dat de gebruiker niet hoeft te navigeren tussen meerdere pagina's, en maakt dus het gebruik een stuk eenvoudiger.
+
+De gebruiker wordt bij een bezoek aan de website verwelkomt door een zero-state design, dat uitnodigt tot interactie (scrollen en/of klikken op een action button). Daarnaast is het mogelijk om op het eerste project te klikken om het volledige scherm te vullen.
